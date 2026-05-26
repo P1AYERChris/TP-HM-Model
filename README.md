@@ -1,4 +1,6 @@
-﻿# TP-HM: Tibetan Plateau Hydrosphere Model
+﻿[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20390683.svg)](https://doi.org/10.5281/zenodo.20390683)
+
+# TP-HM: Tibetan Plateau Hydrosphere Model
 
 TP-HM is a dual-graph environmental modelling workflow for basin-scale, multivariable hydroclimatic forecasting over the Tibetan Plateau. The workflow combines a river-routing graph with a Granger-screened predictive-dependency graph and uses a distributed multiscale graph neural network for reanalysis-consistent hydroclimatic prediction over HydroBASINS sub-basins.
 
@@ -124,3 +126,4 @@ Code is released under the MIT License. See `LICENSE`.
 ## Citation
 
 If you use TP-HM, please cite the archived Zenodo release and the associated manuscript. See `CITATION.cff`.
+

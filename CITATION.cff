@@ -1,5 +1,6 @@
 cff-version: 1.2.0
 message: "If you use TP-HM, please cite the archived software release and the associated manuscript."
+type: software
 title: "TP-HM: an open dual-graph modelling framework for basin-scale hydroclimatic forecasting over the Tibetan Plateau"
 type: software
 authors:
@@ -23,6 +24,9 @@ repository-code: "https://github.com/USERNAME/REPOSITORY"
 url: "https://github.com/USERNAME/REPOSITORY"
 version: "1.0.0"
 date-released: "2026-05-26"
+doi: "10.5281/zenodo.20390683"
+repository-code: "https://github.com/P1AYERChris/TP-HM-Model"
+url: "https://github.com/P1AYERChris/TP-HM-Model"
 license: MIT
 abstract: "TP-HM is a dual-graph environmental modelling workflow for basin-scale multivariable hydroclimatic forecasting over the Tibetan Plateau."
 keywords:
