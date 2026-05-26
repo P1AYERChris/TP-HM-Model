@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use TP-HM, please cite the archived software release and the associated manuscript."
+title: "TP-HM: an open dual-graph modelling framework for basin-scale hydroclimatic forecasting over the Tibetan Plateau"
+type: software
+authors:
+  - family-names: Zhao
+    given-names: Chensong
+  - family-names: Ke
+    given-names: Qihua
+  - family-names: Liu
+    given-names: Shutong
+  - family-names: Wei
+    given-names: Randongfang
+  - family-names: Wang
+    given-names: Jinqiang
+  - family-names: Huang
+    given-names: Jingwei
+  - family-names: Wang
+    given-names: Guangqian
+  - family-names: Zhong
+    given-names: Deyu
+repository-code: "https://github.com/USERNAME/REPOSITORY"
+url: "https://github.com/USERNAME/REPOSITORY"
+version: "1.0.0"
+date-released: "2026-05-26"
+license: MIT
+abstract: "TP-HM is a dual-graph environmental modelling workflow for basin-scale multivariable hydroclimatic forecasting over the Tibetan Plateau."
+keywords:
+  - hydrological modelling
+  - environmental modelling
+  - graph neural network
+  - Graph U-Net
+  - Tibetan Plateau
+  - hydroclimatic forecasting
